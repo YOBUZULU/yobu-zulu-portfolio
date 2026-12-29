@@ -4,7 +4,7 @@ A responsive personal portfolio introducing **Yobu Zulu**, a Computer Scientist 
 
 ## About Me
 
-I am a motivated, detail-oriented Computer Scientist and ICT professional. My academic background includes a Bachelor of Science in Computer Science and a Diploma in Information and Communication Technology (ICT) with Education from Supershine University. My portfolio highlights practical and academic foundations in technical support, data management, teaching, cybersecurity, and software and web development.
+I am a motivated, detail oriented Computer Scientist and ICT professional. My academic background includes a Bachelor of Science in Computer Science and a Diploma in Information and Communication Technology (ICT) with Education from Supershine University. My portfolio highlights practical and academic foundations in technical support, data management, teaching, cybersecurity, and software and web development.
 
 ## Skills
 
@@ -70,6 +70,7 @@ I am a motivated, detail-oriented Computer Scientist and ICT professional. My ac
 - HTML
 - CSS
 - JavaScript
+  
 
 ## Project Structure
 
@@ -86,17 +87,7 @@ yobu-zulu-portfolio-github/
 │   └── Yobu_Zulu_CV_2026.docx
 ├── LICENSE
 ├── README.md
-└── SECURITY.md
 ```
-
-## GitHub Pages Deployment
-
-1. Upload the **contents** of the GitHub-ready package to the root of your repository. Keep `index.html` at the repository root.
-2. Commit the changes to the `main` branch.
-3. In GitHub, open **Settings → Pages** and choose **Deploy from a branch**, then select `main` and `/(root)`.
-4. When the site is deployed, enable **Enforce HTTPS** if the setting is available.
-
-Changes made in the workspace do not update the public site automatically; they must be uploaded and committed to the GitHub repository.
 
 
 ## Copyright and Usage
